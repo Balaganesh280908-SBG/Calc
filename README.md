@@ -34,7 +34,7 @@ HTML code:
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+         <h1>Bala Ganesh S 26010216</h1>
     <div class="calculator">
 
         <h2>Calculator</h2>
@@ -213,7 +213,9 @@ function calculateResult() {
 ~~~
 
 ## OUTPUT:
-<img width="1437" height="717" alt="image" src="https://github.com/user-attachments/assets/fb27670c-06cd-4396-9215-cb641cac0137" />
+
+<img width="1443" height="732" alt="image" src="https://github.com/user-attachments/assets/23e256f8-1e05-4f9c-8d93-de2cf23ad994" />
+
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
